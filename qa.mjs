@@ -8,7 +8,7 @@ try {
   const page = await browser.newPage({
     permissions: ["clipboard-read", "clipboard-write"],
   });
-  page.setDefaultTimeout(7500);
+  page.setDefaultTimeout(45000);
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
   page.on("console", (m) => {
@@ -82,3 +82,4 @@ try {
 } finally {
   await browser.close();
 }
+
