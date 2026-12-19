@@ -1,0 +1,5 @@
+.source
+docs
+.git
+node_modules
+dist
